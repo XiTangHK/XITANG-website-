@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XITANG Ltd | Sustainable Packaging Distribution</title>
+    <meta name="description" content="XITANG Ltd is a Hong Kong-based distributor of sustainable packaging solutions, serving premium brands across the Asia Pacific region.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.5;
+            color: #1E2A2A;
+            background-color: #F9F7F3;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        /* Header */
+        header {
+            background-color: #FFFFFF;
+            box-shadow: 0 1px 0 rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            flex-wrap: wrap;
+        }
+
+        .logo h1 {
+            font-size: 1.5rem;
+            font-weight: 500;
+            letter-spacing: -0.3px;
+            color: #2F5D50;
+        }
+
+        .logo p {
+            font-size: 0.75rem;
+            font-weight: 400;
+            color: #6B7B7B;
+            letter-spacing: 0.2px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            font-weight: 450;
+            font-size: 0.95rem;
+            color: #2F3A3A;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: #C8A77E;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #2F5D50;
+            color: white;
+            padding: 10px 26px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #1E3E35;
+        }
+
+        /* Hero */
+        .hero {
+            background-color: #F9F7F3;
+            padding: 90px 0 70px;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            font-weight: 500;
+            letter-spacing: -1px;
+            color: #1E2A2A;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: #4A5B5B;
+            margin-bottom: 28px;
+        }
+
+        section {
+            padding: 80px 0;
+            border-bottom: 1px solid #E6E2D8;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 480;
+            margin-bottom: 48px;
+            text-align: center;
+            color: #2F5D50;
+            letter-spacing: -0.3px;
+        }
+
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 2px;
+            background-color: #C8A77E;
+            margin: 14px auto 0;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 32px;
+        }
+
+        .card {
+            background: #FFFFFF;
+            padding: 32px 28px;
+            border-radius: 20px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.02);
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: 1px solid #EEEAE2;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 30px -12px rgba(47, 93, 80, 0.1);
+            border-color: #DCD6CC;
+        }
+
+        .card h3 {
+            margin-bottom: 14px;
+            font-weight: 520;
+            font-size: 1.35rem;
+            color: #2F5D50;
+        }
+
+        .card p {
+            color: #4A5B5B;
+            font-size: 0.95rem;
+        }
+
+        .contact-form {
+            max-width: 580px;
+            margin: 0 auto;
+            background: #FFFFFF;
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.03);
+            border: 1px solid #EEEAE2;
+        }
+
+        .form-group {
+            margin-bottom: 22px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 460;
+            font-size: 0.9rem;
+            color: #1E2A2A;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid #DCD6CC;
+            border-radius: 12px;
+            font-family: inherit;
+            background-color: #FEFEFC;
+            color: #1E2A2A;
+            transition: border 0.2s;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #2F5D50;
+        }
+
+        footer {
+            background-color: #FFFFFF;
+            color: #6B7B7B;
+            padding: 32px 0;
+            text-align: center;
+            font-size: 0.85rem;
+            border-top: 1px solid #EEEAE2;
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 16px;
+            }
+            nav ul {
+                gap: 24px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .hero-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 30px;
+            }
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+            .section-title {
+                font-size: 1.7rem;
+            }
+            .card {
+                padding: 24px;
+            }
+            .contact-form {
+                padding: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container header-content">
+        <div class="logo">
+            <h1>XITANG LTD</h1>
+            <p>Sustainable Packaging | Asia Pacific Distribution</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div>
+                <h1>Bridging innovation to Asia Pacific</h1>
+                <p>Specialized distributor of premium sustainable packaging materials — home‑compostable, microplastic‑free, and ready for the region.</p>
+                <a href="#contact" class="btn">Partner with us</a>
+            </div>
+            <div style="text-align: center;">
+                <div style="background: #FFFFFF; border-radius: 40px; padding: 24px 32px; display: inline-block; box-shadow: 0 12px 28px rgba(47, 93, 80, 0.08); border: 1px solid #EEEAE2;">
+                    <p style="font-weight: 500; margin:0; color:#2F5D50;">Sustainable Materials</p>
+                    <p style="margin:8px 0 0; font-size:0.9rem; color:#6B7B7B;">Home‑compostable · No microplastics</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About XITANG Ltd</h2>
+            <div style="max-width: 760px; margin: 0 auto; text-align: center;">
+                <p style="font-size: 1.05rem; color: #2F3A3A;">XITANG Ltd is a Hong Kong‑based company focused on sourcing and distributing next‑generation sustainable packaging to premium brands across Asia Pacific.</p>
+                <p style="margin-top: 20px; color: #4A5B5B;">We combine local market knowledge, logistics expertise, and a deep commitment to circular economy principles — helping material innovators enter the region smoothly.</p>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 28px; margin-top: 52px;">
+                <div style="text-align: center; padding: 24px 16px; background: #FFFFFF; border-radius: 20px; border: 1px solid #EEEAE2;">
+                    <h3 style="font-weight: 520; color:#2F5D50;">Hong Kong Base</h3>
+                    <p style="color:#6B7B7B; font-size:0.9rem;">Free port, world-class logistics, legal transparency</p>
+                </div>
+                <div style="text-align: center; padding: 24px 16px; background: #FFFFFF; border-radius: 20px; border: 1px solid #EEEAE2;">
+                    <h3 style="font-weight: 520; color:#2F5D50;">Regional Reach</h3>
+                    <p style="color:#6B7B7B; font-size:0.9rem;">Greater China · Japan · Korea · ASEAN</p>
+                </div>
+                <div style="text-align: center; padding: 24px 16px; background: #FFFFFF; border-radius: 20px; border: 1px solid #EEEAE2;">
+                    <h3 style="font-weight: 520; color:#2F5D50;">7‑Day Delivery</h3>
+                    <p style="color:#6B7B7B; font-size:0.9rem;">To any major Asian city from HK hub</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" style="background-color: #FEFCF8;">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Local Warehousing</h3>
+                    <p>Security stock in Hong Kong for fast, reliable fulfillment across Asia. No long lead times from Europe.</p>
+                </div>
+                <div class="card">
+                    <h3>Regulatory Compliance</h3>
+                    <p>HS code classification, import declarations, and local testing support. We handle the paperwork.</p>
+                </div>
+                <div class="card">
+                    <h3>B2B Sales + Marketing</h3>
+                    <p>Direct relationships with premium brands, trade show representation, and localized promotion.</p>
+                </div>
+                <div class="card">
+                    <h3>Technical Support</h3>
+                    <p>First‑line assistance and feedback to manufacturers for continuous improvement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-form">
+                <form action="https://formsubmit.co/XITANGLuxe@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="New enquiry from XITANG website">
+                    <input type="hidden" name="_captcha" value="false">
+                    <div class="form-group">
+                        <label>Full name</label>
+                        <input type="text" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email address</label>
+                        <input type="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Company / Brand</label>
+                        <input type="text" name="company">
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea name="message" rows="4" placeholder="Tell us about your sustainable packaging needs..."></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                </form>
+                <p style="text-align: center; margin-top: 24px; font-size: 0.85rem; color: #8A9A9A;">
+                    Hong Kong SAR | XITANGLuxe@gmail.com
+                </p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2025 XITANG Ltd — Sustainable packaging distribution for Asia Pacific</p>
+    </div>
+</footer>
+
+</body>
+</html>
